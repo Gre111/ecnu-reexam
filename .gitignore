@@ -1,0 +1,27 @@
+# Large third-party courseware, videos, textbooks, and nested git repos
+01-cpp-algo/MIT-6.006-Spring2020/
+01-cpp-algo/books-and-slides/
+02-cs144/imp/
+02-cs144/checkpoints/
+02-cs144/videos/
+03-mit-math/
+
+# Local competitive programming test scratch files & compiled binaries
+01-cpp-algo/local-env/**/in*.txt
+01-cpp-algo/local-env/in*.txt
+01-cpp-algo/local-env/**/input*.txt
+01-cpp-algo/local-env/input*.txt
+01-cpp-algo/local-env/**/ans*.txt
+01-cpp-algo/local-env/ans*.txt
+01-cpp-algo/local-env/**/out*.txt
+01-cpp-algo/local-env/out*.txt
+*.out
+*.dSYM/
+*.o
+
+# OS & editor junk
+.DS_Store
+*.swp
+*.swo
+*.tmp
+*.part
