@@ -25,3 +25,7 @@
 *.swo
 *.tmp
 *.part
+
+# Local re-exam dashboard & CLI (local-only, not pushed to GitHub)
+/dashboard/
+/scripts/reexam
